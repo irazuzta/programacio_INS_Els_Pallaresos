@@ -18,6 +18,13 @@ def divideix(p, d):
     """
     quocient = [0]
     residu = normalitza(p)
+    # És la divisió que feu a mà. Repetiu mentre el residu no sigui zero
+    # i grau(residu) >= grau(d):
+    #     c = el primer coeficient del residu
+    #     n = grau(residu) - grau(d)
+    #     quocient = quocient + c·xⁿ        (suma i monomi)
+    #     residu   = residu - d · c·xⁿ      (resta i per_monomi)
+    # Al final, retorneu quocient, residu
     pass
 
 

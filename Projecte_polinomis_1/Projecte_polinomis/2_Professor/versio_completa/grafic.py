@@ -27,3 +27,19 @@ def dibuixa_diversos(polinomis, inici, final):
     plt.legend()
     plt.show()
 
+
+# ---------- AMPLIACIÓ ----------
+
+def dibuixa_amb_punts(p, inici, final, titol, punts):
+    """Com dibuixa, i a més marca amb un punt cada x de la llista punts."""
+    xs, ys = taula_valors(p, inici, final, 0.1)
+    plt.figure()
+    plt.plot(xs, ys)
+    for x in punts:
+        valors_x, valors_y = taula_valors(p, x, x, 1)
+        plt.plot(valors_x, valors_y, "o")
+    plt.axhline(0, color="black", linewidth=0.8)
+    plt.axvline(0, color="black", linewidth=0.8)
+    plt.grid(True)
+    plt.title(titol)
+    plt.show()

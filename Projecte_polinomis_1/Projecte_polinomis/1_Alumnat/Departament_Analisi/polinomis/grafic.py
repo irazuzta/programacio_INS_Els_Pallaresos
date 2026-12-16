@@ -27,3 +27,6 @@ def dibuixa_diversos(polinomis, inici, final):
     pass
     plt.show()
 
+
+# ---------- AMPLIACIÓ (opcional) ----------
+# dibuixa_amb_punts(p, inici, final, titol, punts)

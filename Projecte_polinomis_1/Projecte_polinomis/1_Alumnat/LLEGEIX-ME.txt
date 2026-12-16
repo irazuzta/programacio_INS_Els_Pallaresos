@@ -1,0 +1,27 @@
+PROJECTE POLINOMIS · Programació 1r de Batxillerat
+==================================================
+
+Aquesta carpeta (0 · Material) és només per descarregar: no hi pugeu res.
+
+Què hi ha:
+  Rubrica_projecte_polinomis.pdf      com s'avaluarà el projecte
+  Departament_X/
+    Projecte_polinomis_Departament_X.pdf   instruccions completes del vostre departament
+    seguiment_x.txt                         full de seguiment del departament
+    polinomis/                              kit + plantilles + tests (descarregueu la carpeta sencera)
+  Integracio/                               l'aplicació (app.py, eines_app.py) i un fitxer d'opcions
+                                            per departament, per a la sessió d'integració (sessió 7)
+
+Com començar:
+  1. Descarregueu la carpeta del vostre departament i llegiu el PDF.
+  2. Obriu amb Thonny el fitxer de la vostra parella (dins de polinomis/) i escriviu
+     a la línia 2 els vostres codis d'alumne.
+  3. Executeu el fitxer test_<mòdul>.py per veure quants tests passen.
+  4. Abans de la sessió 7, llegiu Integracio/app.py i eines_app.py.
+
+Cada sessió, abans d'acabar la classe:
+  - Cada parella puja el seu mòdul i els seus tests a la carpeta
+    «N · Departament X > Parella N · mòdul.py».
+  - El seguiment l'omplim entre tots: cada parella escriu el seu apartat i el coordinador
+    del dia omple la capçalera i puja seguiment_x.txt a «N · Departament X > Seguiment».
+  - Substituïu sempre la versió anterior: una sola còpia de cada fitxer.

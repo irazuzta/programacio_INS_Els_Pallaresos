@@ -4,6 +4,7 @@
 # Programeu les funcions d'aquest fitxer. NO canvieu els noms de les funcions
 # ni els paràmetres: són el contracte amb la resta del projecte.
 # Proveu-les amb el fitxer test_arrels.py (F5).
+# Hi ha parts ja fetes: llegiu-les bé abans de començar.
 
 from base import normalitza, grau
 # Funcions de l'altra parella del departament (ruffini.py).
@@ -16,12 +17,19 @@ def divisors(n):
     Exemple: 6 -> [-6, -3, -2, -1, 1, 2, 3, 6]
     """
     n = abs(n)
-    pass
+    positius = []
+    for d in range(1, n + 1):
+        pass                   # si d divideix n, afegiu-lo a positius
+    negatius = []
+    for d in positius:
+        negatius.insert(0, -d)  # insert(0, ...) posa -d al davant: queden ordenats
+    return negatius + positius
 
 
 def arrels_enteres(p):
     """Arrels enteres de p, ordenades i sense repetir.
     (El terme independent no és 0.)  Exemple: [1, -6, 11, -6] -> [1, 2, 3]
+    Pista: les arrels enteres són divisors del terme independent, p[-1].
     """
     arrels = []
     pass
@@ -33,6 +41,10 @@ def treu_arrel(p, a):
     Exemple: ([1, -2, 1], 1) -> ([1], 2)
     """
     vegades = 0
+    # Repetiu mentre grau(p) >= 1 i a sigui arrel de p:
+    #     p, residu = ruffini(p, a)      (p passa a ser el quocient)
+    #     una vegada més
+    # Al final, retorneu p, vegades
     pass
 
 
@@ -42,7 +54,11 @@ def factoritza(p):
     """
     arrels = []
     queda = normalitza(p)
-    pass
+    for a in arrels_enteres(p):
+        # treu_arrel(queda, a) retorna el nou quocient i quantes vegades:
+        # guardeu el quocient a queda i afegiu a a arrels tantes vegades com calgui.
+        pass
+    return arrels, queda
 
 
 # ---------- AMPLIACIÓ (opcional) ----------

@@ -2,14 +2,18 @@ PROJECTE POLINOMIS · Programació 1r de Batxillerat
 ==================================================
 Cap fitxer porta noms d'alumnes: només els codis d'alumne del curs.
 
-Calendari: 1 sessió d'explicació i tests · 4-5 sessions de desenvolupament ·
-1 sessió de proves finals. Cada sessió, tota la feina (mòdul, tests, seguiment) es puja
-actualitzada a la carpeta del Drive del departament. Després el professor ajunta tots els mòduls a app.py.
+Calendari (8 sessions): 1 presentació (demo de l'app acabada, entorn, tests) · 5 de desenvolupament
+(sessions 2-6) · 1 d'integració (sessió 7: cada departament ajunta els seus mòduls i programa les
+seves opcions del menú a opcions_<departament>.py; després, prova final de l'app sencera) ·
+1 de proves finals i lliurament. Després, la prova individual.
+Cada sessió, tota la feina (mòdul, tests, seguiment) es puja actualitzada a la carpeta del Drive
+del departament. El seguiment l'omplen entre tots: cada parella el seu apartat; el coordinador
+la capçalera, les anotacions i la pujada.
 
 Drive: https://drive.google.com/drive/folders/1XO-Zz_YzfU6Wabaw7PN7uq8AkhIo7mCY
   (Classroom > Programació 26-27 (1r de Batxillerat) > Projecte polinomis)
   0 · Material                  material de l'alumnat (només lectura): LLEGEIX-ME, rúbrica i
-                                una carpeta per departament (PDF, seguiment, polinomis/)
+                                una carpeta per departament (PDF, seguiment, polinomis/) i Integracio/
   1 · Departament Interfície    Parella 1 · text.py, Parella 2 · lectura.py, Seguiment
   2 · Departament Àlgebra       Parella 3 · operacions.py, Parella 4 · divisio.py, Seguiment
   3 · Departament Arrels        Parella 5 · ruffini.py, Parella 6 · arrels.py, Seguiment
@@ -22,13 +26,15 @@ Drive: https://drive.google.com/drive/folders/1XO-Zz_YzfU6Wabaw7PN7uq8AkhIo7mCY
                       - Rubrica_projecte_polinomis.pdf
                       - seguiment_x.txt                         documentació del coordinador (8 sessions)
                       - polinomis/                              kit + 2 plantilles + 2 fitxers de tests
+                        (les plantilles dels mòduls més llargs porten part del codi fet)
+  Integracio/         app.py i eines_app.py (fets) + opcions_<departament>.py (per completar a la sessió 7)
   Rubrica_projecte_polinomis.pdf
 
 2_Professor/          NO es comparteix amb l'alumnat.
-  versio_completa/    Tot el projecte fet i funcionant: executeu app.py o qualsevol test_*.py.
-  app_solucio.py      L'app completa: per ajuntar els mòduls de l'alumnat, poseu-la a la carpeta
-                      amb els 8 mòduls i el kit, i a entorn.py
-                      ACABATS = ["operacions", "ruffini", "avaluacio", "text"].
+  versio_completa/    Tot el projecte fet i funcionant, amb l'estructura de la integració (app.py,
+                      eines_app.py i els 4 opcions_*.py resolts): executeu app.py o qualsevol test_*.py.
+                      Per a la sessió 7, entorn.py amb ACABATS = ["operacions", "ruffini", "avaluacio", "text"].
+  app_solucio.py      L'app completa en un sol fitxer (totes les opcions dins), per si cal un pla B.
   Avaluacio_IA/       prompt_avaluacio_IA.txt i la rúbrica, per avaluar cada mòdul amb la IA.
   solucions/ tests/ plantilles/ kit/
   Especificacio.txt   Enllaç a l'especificació completa.

@@ -6,8 +6,10 @@
    Parella 1 (text.py): codi ...... i codi ......
    Parella 2 (lectura.py): codi ...... i codi ......
 
- Com s'omple: cada sessió, el coordinador del dia omple el seu apartat
- al final de la classe. Escriviu a continuació dels dos punts.
+ Com s'omple: entre tots. Abans d'acabar cada classe, cada parella escriu
+ el seu apartat; el coordinador del dia omple la capçalera (data,
+ assistents, absents) i les anotacions, comprova que no falti res i puja
+ el fitxer. Escriviu a continuació dels dos punts.
  Per identificar persones feu servir sempre el codi d'alumne, mai el nom.
  Assistents: qui ha vingut a classe. Consultes: què s'ha preguntat al
  professor, què s'ha buscat a Internet i què s'ha demanat a la IA, i per a què.
@@ -15,7 +17,7 @@
  Si calen més sessions, copieu un apartat sencer al final i canvieu el número.
 
 --------------------------------------------------------------
- SESSIÓ 1
+ SESSIÓ 1 · presentació
 --------------------------------------------------------------
  Data: 
  Coordinador/a (codi): 
@@ -177,7 +179,7 @@
 
 
 --------------------------------------------------------------
- SESSIÓ 7
+ SESSIÓ 7 · integració
 --------------------------------------------------------------
  Data: 
  Coordinador/a (codi): 
@@ -204,7 +206,7 @@
 
 
 --------------------------------------------------------------
- SESSIÓ 8
+ SESSIÓ 8 · proves finals i lliurament
 --------------------------------------------------------------
  Data: 
  Coordinador/a (codi): 

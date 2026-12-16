@@ -45,4 +45,21 @@ seccio("Mínim · dibuixa_diversos")
 comprova(nombre_de_corbes, [[[1, 0, -4], [2, 3]], -3, 3], 2, "dues corbes amb nom")
 comprova(te_llegenda, [[[1, 0, -4], [2, 3]], -3, 3], True, "té llegenda")
 
+try:
+    from grafic import dibuixa_amb_punts
+
+    def punts_marcats(p, inici, final, punts):
+        dibuixa_amb_punts(p, inici, final, "prova", punts)
+        marcats = 0
+        for linia in plt.gca().lines:
+            if linia.get_marker() == "o":
+                marcats = marcats + 1
+        return marcats
+
+    seccio("Ampliació · dibuixa_amb_punts")
+    comprova(punts_marcats, [[1, 0, -4], -3, 3, [-2, 2]], 2, "dos punts marcats amb o")
+except ImportError:
+    print()
+    print("(Ampliació no començada)")
+
 resum()
