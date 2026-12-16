@@ -1,6 +1,6 @@
 # falsos.py · VERSIONS FALSES de les funcions dels mòduls proveïdors (ja ve fet)
 #
-# Funcionen per a qualsevol polinomi, així ningú no ha d'esperar ningú.
+# Funcionen per a qualsevol polinomi, així cap grup no depèn de la feina d'un altre.
 # ATENCIÓ: estan escrites amb eines que NO podeu fer servir al projecte
 # (comprensió de llistes, zip, accumulate, lambda...). Si aquest codi apareix
 # en un mòdul vostre, compta com a còpia. No cal entendre'l: només fer-lo servir.

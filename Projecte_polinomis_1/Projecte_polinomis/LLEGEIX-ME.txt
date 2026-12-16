@@ -2,11 +2,15 @@ PROJECTE POLINOMIS · Programació 1r de Batxillerat
 ==================================================
 Cap fitxer porta noms d'alumnes: només els codis d'alumne del curs.
 
-Calendari (8 sessions): 1 presentació (demo de l'app acabada, entorn, tests) · 5 de desenvolupament
-(sessions 2-6) · 1 d'integració (sessió 7: cada departament ajunta els seus mòduls; l'app.py es dona feta però tota
+Nota: 60 % projecte (per parella, rúbrica) + 40 % prova individual (test personalitzat amb descompte).
+La ponderació només s'aplica si les dues notes són >= 4; si alguna és < 4, la nota final és com a màxim
+un 5 (i suspesa si la ponderació dona menys de 5).
+
+Calendari orientatiu (proposta, ajustable): inici (demo de l'app acabada, entorn, tests) · unes 5 sessions
+de desenvolupament · integració (cada departament ajunta els seus mòduls; l'app.py es dona feta però tota
 comentada en 14 blocs: la descomenten bloc a bloc i expliquen com funciona cada bloc que els toca,
 segons la Pauta_comentaris_app.pdf; després, prova final de l'app sencera) ·
-1 de proves finals i lliurament. Després, la prova individual.
+proves finals i lliurament. Després, la prova individual.
 Cada sessió, tota la feina (mòdul, tests, seguiment) es puja actualitzada a la carpeta del Drive
 del departament. El seguiment l'omplen entre tots: cada parella el seu apartat; el coordinador
 la capçalera, les anotacions i la pujada.
@@ -25,16 +29,16 @@ Drive: https://drive.google.com/drive/folders/1XO-Zz_YzfU6Wabaw7PN7uq8AkhIo7mCY
   Departament_X/      Una carpeta per departament:
                       - Projecte_polinomis_Departament_X.pdf  instruccions completes (amb la rúbrica a l'annex)
                       - Rubrica_projecte_polinomis.pdf
-                      - seguiment_x.txt                         documentació del coordinador (8 sessions)
+                      - seguiment_x.txt                         full de seguiment (un apartat per sessió)
                       - polinomis/                              kit + 2 plantilles + 2 fitxers de tests
                         (les plantilles dels mòduls més llargs porten part del codi fet)
-  Integracio/         app.py tota comentada en 14 blocs + Pauta_comentaris_app.pdf (sessió 7).
+  Integracio/         app.py tota comentada en 14 blocs + Pauta_comentaris_app.pdf (sessió d'integració).
                       Blocs 1, 2, 3 i 14: tots · Interfície 4-6 · Àlgebra 7, 8 i 13 · Arrels 9-10 · Anàlisi 11-12.
   Rubrica_projecte_polinomis.pdf
 
 2_Professor/          NO es comparteix amb l'alumnat.
   versio_completa/    Tot el projecte fet i funcionant: executeu app.py o qualsevol test_*.py.
-                      Per a la sessió 7, entorn.py amb ACABATS = ["operacions", "ruffini", "avaluacio", "text"].
+                      Per a la sessió d'integració, entorn.py amb ACABATS = ["operacions", "ruffini", "avaluacio", "text"].
   app_solucio.py      L'app completa sense comentaris de blocs.
   app_model_comentat.py  L'app amb un comentari model a cada bloc: referència per corregir els comentaris.
   Avaluacio_IA/       prompt_avaluacio_IA.txt i la rúbrica, per avaluar cada mòdul amb la IA.

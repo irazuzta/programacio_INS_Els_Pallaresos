@@ -19,7 +19,7 @@ T'adjunto:
 3. Els seus tests propis (test_<mòdul>_propis.py) i els que han fet per a l'altra
    parella del departament (test_<altre>_creuats.py).
 4. El fitxer de seguiment del departament (seguiment_<departament>.txt).
-5. Què ha passat a la sessió d'integració (seguiment de la sessió 7) i, si teniu l'app.py comentada del departament,
+5. Què ha passat a la sessió d'integració (seguiment d'aquella sessió) i, si teniu l'app.py comentada del departament,
    la qualitat dels comentaris dels blocs que li toquen (pauta: què fa, com ho fa, per què, precisió).
 6. Les versions del mòdul pujades al Drive al final de cada sessió (historial de versions).
 
