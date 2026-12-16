@@ -27,27 +27,3 @@ def dibuixa_diversos(polinomis, inici, final):
     plt.legend()
     plt.show()
 
-
-# ---------- AMPLIACIÓ ----------
-
-def grafic_ascii(p, inici, final):
-    """Gràfic amb caràcters: una columna per a cada x enter, files de valors."""
-    xs, ys = taula_valors(p, inici, final, 1)
-    maxim = max(ys)
-    minim = min(ys)
-    files = []
-    y = maxim
-    while y >= minim:
-        fila = ""
-        for i in range(len(xs)):
-            if round(ys[i]) == y:
-                fila = fila + "*"
-            elif xs[i] == 0:
-                fila = fila + "|"
-            elif y == 0:
-                fila = fila + "-"
-            else:
-                fila = fila + " "
-        files.append(fila)
-        y = y - 1
-    return "\n".join(files)

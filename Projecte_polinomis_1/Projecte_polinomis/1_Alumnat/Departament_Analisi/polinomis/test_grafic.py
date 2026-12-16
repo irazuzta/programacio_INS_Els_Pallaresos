@@ -45,12 +45,4 @@ seccio("Mínim · dibuixa_diversos")
 comprova(nombre_de_corbes, [[[1, 0, -4], [2, 3]], -3, 3], 2, "dues corbes amb nom")
 comprova(te_llegenda, [[[1, 0, -4], [2, 3]], -3, 3], True, "té llegenda")
 
-try:
-    from grafic import grafic_ascii
-    seccio("Ampliació · grafic_ascii")
-    comprova(lambda p, a, b: "*" in grafic_ascii(p, a, b), [[1, 0, -4], -3, 3], True, "retorna un text amb *")
-except ImportError:
-    print()
-    print("(Ampliació no començada)")
-
 resum()
