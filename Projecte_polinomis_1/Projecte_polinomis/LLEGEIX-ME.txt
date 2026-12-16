@@ -1,0 +1,34 @@
+PROJECTE POLINOMIS · Programació 1r de Batxillerat
+==================================================
+Cap fitxer porta noms d'alumnes: només els codis d'alumne del curs.
+
+Calendari: 1 sessió d'explicació i tests · 4-5 sessions de desenvolupament ·
+1 sessió de proves finals. Cada sessió, tota la feina (mòdul, tests, seguiment) es puja
+actualitzada a la carpeta del Drive del departament. Després el professor ajunta tots els mòduls a app.py.
+
+Drive: https://drive.google.com/drive/folders/1XO-Zz_YzfU6Wabaw7PN7uq8AkhIo7mCY
+  (Classroom > Programació 26-27 (1r de Batxillerat) > Projecte polinomis)
+  0 · Material                  material de l'alumnat (només lectura): LLEGEIX-ME, rúbrica i
+                                una carpeta per departament (PDF, seguiment, polinomis/)
+  1 · Departament Interfície    Parella 1 · text.py, Parella 2 · lectura.py, Seguiment
+  2 · Departament Àlgebra       Parella 3 · operacions.py, Parella 4 · divisio.py, Seguiment
+  3 · Departament Arrels        Parella 5 · ruffini.py, Parella 6 · arrels.py, Seguiment
+  4 · Departament Anàlisi       Parella 7 · avaluacio.py, Parella 8 · grafic.py, Seguiment
+  Permisos: 0 · Material només lectura; carpetes de departament amb edició.
+
+1_Alumnat/            Es comparteix amb l'alumnat.
+  Departament_X/      Una carpeta per departament:
+                      - Projecte_polinomis_Departament_X.pdf  instruccions completes (amb la rúbrica a l'annex)
+                      - Rubrica_projecte_polinomis.pdf
+                      - seguiment_x.txt                         documentació del coordinador (8 sessions)
+                      - polinomis/                              kit + 2 plantilles + 2 fitxers de tests
+  Rubrica_projecte_polinomis.pdf
+
+2_Professor/          NO es comparteix amb l'alumnat.
+  versio_completa/    Tot el projecte fet i funcionant: executeu app.py o qualsevol test_*.py.
+  app_solucio.py      L'app completa: per ajuntar els mòduls de l'alumnat, poseu-la a la carpeta
+                      amb els 8 mòduls i el kit, i a entorn.py
+                      ACABATS = ["operacions", "ruffini", "avaluacio", "text"].
+  Avaluacio_IA/       prompt_avaluacio_IA.txt i la rúbrica, per avaluar cada mòdul amb la IA.
+  solucions/ tests/ plantilles/ kit/
+  Especificacio.txt   Enllaç a l'especificació completa.

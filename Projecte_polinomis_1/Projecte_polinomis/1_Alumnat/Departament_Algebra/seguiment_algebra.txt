@@ -1,0 +1,232 @@
+==============================================================
+ PROJECTE POLINOMIS · SEGUIMENT DEL DEPARTAMENT ÀLGEBRA
+==============================================================
+
+ Membres del departament (només codis d'alumne, cap nom)
+   Parella 3 (operacions.py): codi ...... i codi ......
+   Parella 4 (divisio.py): codi ...... i codi ......
+
+ Com s'omple: cada sessió, el coordinador del dia omple el seu apartat
+ al final de la classe. Escriviu a continuació dels dos punts.
+ Per identificar persones feu servir sempre el codi d'alumne, mai el nom.
+ Assistents: qui ha vingut a classe. Consultes: què s'ha preguntat al
+ professor, què s'ha buscat a Internet i què s'ha demanat a la IA, i per a què.
+ Al final de cada sessió, aquest fitxer es puja actualitzat a la carpeta del Drive.
+ Si calen més sessions, copieu un apartat sencer al final i canvieu el número.
+
+--------------------------------------------------------------
+ SESSIÓ 1
+--------------------------------------------------------------
+ Data: 
+ Coordinador/a (codi): 
+ Assistents (codis): 
+ Absents (codis): 
+
+ Parella 3 (operacions.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Parella 4 (divisio.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Anotacions del departament (acords, dubtes sobre el contracte): 
+
+
+--------------------------------------------------------------
+ SESSIÓ 2
+--------------------------------------------------------------
+ Data: 
+ Coordinador/a (codi): 
+ Assistents (codis): 
+ Absents (codis): 
+
+ Parella 3 (operacions.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Parella 4 (divisio.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Anotacions del departament (acords, dubtes sobre el contracte): 
+
+
+--------------------------------------------------------------
+ SESSIÓ 3
+--------------------------------------------------------------
+ Data: 
+ Coordinador/a (codi): 
+ Assistents (codis): 
+ Absents (codis): 
+
+ Parella 3 (operacions.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Parella 4 (divisio.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Anotacions del departament (acords, dubtes sobre el contracte): 
+
+
+--------------------------------------------------------------
+ SESSIÓ 4
+--------------------------------------------------------------
+ Data: 
+ Coordinador/a (codi): 
+ Assistents (codis): 
+ Absents (codis): 
+
+ Parella 3 (operacions.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Parella 4 (divisio.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Anotacions del departament (acords, dubtes sobre el contracte): 
+
+
+--------------------------------------------------------------
+ SESSIÓ 5
+--------------------------------------------------------------
+ Data: 
+ Coordinador/a (codi): 
+ Assistents (codis): 
+ Absents (codis): 
+
+ Parella 3 (operacions.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Parella 4 (divisio.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Anotacions del departament (acords, dubtes sobre el contracte): 
+
+
+--------------------------------------------------------------
+ SESSIÓ 6
+--------------------------------------------------------------
+ Data: 
+ Coordinador/a (codi): 
+ Assistents (codis): 
+ Absents (codis): 
+
+ Parella 3 (operacions.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Parella 4 (divisio.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Anotacions del departament (acords, dubtes sobre el contracte): 
+
+
+--------------------------------------------------------------
+ SESSIÓ 7
+--------------------------------------------------------------
+ Data: 
+ Coordinador/a (codi): 
+ Assistents (codis): 
+ Absents (codis): 
+
+ Parella 3 (operacions.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Parella 4 (divisio.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Anotacions del departament (acords, dubtes sobre el contracte): 
+
+
+--------------------------------------------------------------
+ SESSIÓ 8
+--------------------------------------------------------------
+ Data: 
+ Coordinador/a (codi): 
+ Assistents (codis): 
+ Absents (codis): 
+
+ Parella 3 (operacions.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Parella 4 (divisio.py)
+   Què hem fet: 
+   Tests superats: 
+   Dificultats: 
+   Consultes al professor: 
+   Consultes a Internet: 
+   Consultes a la IA: 
+
+ Anotacions del departament (acords, dubtes sobre el contracte): 
+
+
