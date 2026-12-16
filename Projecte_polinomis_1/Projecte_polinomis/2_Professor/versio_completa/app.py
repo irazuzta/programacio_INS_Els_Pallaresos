@@ -46,6 +46,7 @@ def mostra_menu():
     print("7. Arrels i factorització")
     print("8. Valor en un punt i taula de valors")
     print("9. Gràfic")
+    print("10. Eliminar un polinomi de la biblioteca")
     print("0. Sortir")
 
 
@@ -171,6 +172,22 @@ def opcio_grafic(noms, polinomis):
     registra("gràfic de " + nom)
 
 
+# ---------- BIBLIOTECA: ELIMINAR ----------
+
+def opcio_eliminar(noms, polinomis):
+    nom, p = demana_polinomi(noms, polinomis)
+    if p == []:
+        return
+    if input("Segur que vols eliminar " + nom + " = " + com_a_text(p) + "? (s/n): ") != "s":
+        print("No s'ha eliminat res.")
+        return
+    i = noms.index(nom)
+    noms.pop(i)
+    polinomis.pop(i)
+    print(nom + " s'ha eliminat de la biblioteca.")
+    registra("eliminat " + nom)
+
+
 # ---------- PROGRAMA PRINCIPAL ----------
 
 noms, polinomis = carrega_biblioteca(BIBLIOTECA)
@@ -197,6 +214,8 @@ while opcio != "0":
         opcio_valors(noms, polinomis)
     elif opcio == "9":
         opcio_grafic(noms, polinomis)
+    elif opcio == "10":
+        opcio_eliminar(noms, polinomis)
     elif opcio != "0":
         print("Opció no vàlida.")
 desa_biblioteca(BIBLIOTECA, noms, polinomis)

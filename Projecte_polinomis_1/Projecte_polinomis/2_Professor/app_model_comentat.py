@@ -274,7 +274,31 @@ def opcio_grafic(noms, polinomis):
 
 
 # ======================================================================
-# BLOC 13 · El menú i el programa principal
+# BLOC 13 · Opció 10 · eliminar un polinomi de la biblioteca
+# Comenteu-lo: Departament Àlgebra
+# ----------------------------------------------------------------------
+# > Demana un polinomi de la biblioteca i, abans d'esborrar res, demana confirmació: si l'usuari
+# > no respon s, no fa res. Si confirma, busca la posició del nom (noms.index) i l'esborra amb pop
+# > de les dues llistes alhora, perquè noms i polinomis han de continuar aparellats. Ho registra.
+# > L'esborrat només és definitiu quan es desa la biblioteca (opció 3 o en sortir).
+# ----------------------------------------------------------------------
+def opcio_eliminar(noms, polinomis):
+    nom, p = demana_polinomi(noms, polinomis)
+    if p == []:
+        return
+    if input("Segur que vols eliminar " + nom + " = " + com_a_text(p) + "? (s/n): ") != "s":
+        print("No s'ha eliminat res.")
+        return
+    i = noms.index(nom)
+    noms.pop(i)
+    polinomis.pop(i)
+    print(nom + " s'ha eliminat de la biblioteca.")
+    registra("eliminat " + nom)
+# ============================== fi del bloc 13
+
+
+# ======================================================================
+# BLOC 14 · El menú i el programa principal
 # Comenteu-lo: TOTS ELS DEPARTAMENTS
 # ----------------------------------------------------------------------
 # > mostra_menu només escriu les opcions. El programa principal comença carregant la biblioteca
@@ -294,6 +318,7 @@ def mostra_menu():
     print("7. Arrels i factorització")
     print("8. Valor en un punt i taula de valors")
     print("9. Gràfic")
+    print("10. Eliminar un polinomi de la biblioteca")
     print("0. Sortir")
 
 
@@ -321,8 +346,10 @@ while opcio != "0":
         opcio_valors(noms, polinomis)
     elif opcio == "9":
         opcio_grafic(noms, polinomis)
+    elif opcio == "10":
+        opcio_eliminar(noms, polinomis)
     elif opcio != "0":
         print("Opció no vàlida.")
 desa_biblioteca(BIBLIOTECA, noms, polinomis)
 print("Biblioteca desada. Fins aviat!")
-# ============================== fi del bloc 13
+# ============================== fi del bloc 14

@@ -4,7 +4,7 @@ Cap fitxer porta noms d'alumnes: només els codis d'alumne del curs.
 
 Calendari (8 sessions): 1 presentació (demo de l'app acabada, entorn, tests) · 5 de desenvolupament
 (sessions 2-6) · 1 d'integració (sessió 7: cada departament ajunta els seus mòduls; l'app.py es dona feta però tota
-comentada en 13 blocs: la descomenten bloc a bloc i expliquen com funciona cada bloc que els toca,
+comentada en 14 blocs: la descomenten bloc a bloc i expliquen com funciona cada bloc que els toca,
 segons la Pauta_comentaris_app.pdf; després, prova final de l'app sencera) ·
 1 de proves finals i lliurament. Després, la prova individual.
 Cada sessió, tota la feina (mòdul, tests, seguiment) es puja actualitzada a la carpeta del Drive
@@ -28,8 +28,8 @@ Drive: https://drive.google.com/drive/folders/1XO-Zz_YzfU6Wabaw7PN7uq8AkhIo7mCY
                       - seguiment_x.txt                         documentació del coordinador (8 sessions)
                       - polinomis/                              kit + 2 plantilles + 2 fitxers de tests
                         (les plantilles dels mòduls més llargs porten part del codi fet)
-  Integracio/         app.py tota comentada en 13 blocs + Pauta_comentaris_app.pdf (sessió 7).
-                      Blocs 1, 2, 3 i 13: tots · Interfície 4-6 · Àlgebra 7-8 · Arrels 9-10 · Anàlisi 11-12.
+  Integracio/         app.py tota comentada en 14 blocs + Pauta_comentaris_app.pdf (sessió 7).
+                      Blocs 1, 2, 3 i 14: tots · Interfície 4-6 · Àlgebra 7, 8 i 13 · Arrels 9-10 · Anàlisi 11-12.
   Rubrica_projecte_polinomis.pdf
 
 2_Professor/          NO es comparteix amb l'alumnat.
