@@ -1,59 +1,331 @@
-# app.py · Aplicació del projecte polinomis (ja ve fet, NO es modifica)
-# És el programa que fa servir tots els mòduls. Les opcions del menú són als fitxers
-# opcions_<departament>.py: cada departament programa les seves a la sessió d'integració.
-
-from lectura import carrega_biblioteca, desa_biblioteca
-from eines_app import BIBLIOTECA
-from opcions_interficie import opcio_introduir, opcio_biblioteca, opcio_desar
-from opcions_algebra import opcio_operar, opcio_dividir
-from opcions_arrels import opcio_ruffini, opcio_arrels
-from opcions_analisi import opcio_valors, opcio_grafic
-
-
-def mostra_menu():
-    print()
-    print("========= POLINOMIS =========")
-    print("1. Introduir un polinomi")
-    print("2. Veure la biblioteca")
-    print("3. Desar la biblioteca")
-    print("4. Sumar, restar o multiplicar")
-    print("5. Dividir")
-    print("6. Ruffini per (x - a)")
-    print("7. Arrels i factorització")
-    print("8. Valor en un punt i taula de valors")
-    print("9. Gràfic")
-    print("0. Sortir")
+# app.py · Aplicació del projecte polinomis
+# Departament: ..................   Codis d'alumne: ......................
+#
+# L'aplicació ja està feta, però tot el codi està comentat (cada línia comença per #).
+# Treballeu bloc a bloc, en ordre:
+#   1. Llegiu el codi del bloc i descomenteu-lo: traieu el # del principi de cada línia
+#      (amb Thonny: seleccioneu només les línies de codi i Format > Descomenta, Alt+4).
+#      Compte: només s'esborra el # que hi ha just davant del codi; la sagnia es manté.
+#   2. Als blocs que us toquen («Comenteu-lo: ...»), escriviu el vostre comentari a l'espai
+#      preparat, a les línies que comencen per "# >". Seguiu la pauta de comentaris.
+#   3. Quan tots els blocs estiguin descomentats, executeu l'app (F5) i feu la prova final.
+# L'app només funciona amb els 8 mòduls i el kit a la mateixa carpeta.
 
 
-# ---------- PROGRAMA PRINCIPAL ----------
-# Les dues llistes noms i polinomis són la biblioteca: es carreguen del fitxer en començar,
-# totes les opcions les reben, i es desen al fitxer en sortir.
+# ======================================================================
+# BLOC 1 · Importacions i noms dels fitxers
+# Comenteu-lo: TOTS ELS DEPARTAMENTS
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#from lectura import llegir_coeficients, cerca_polinomi, desa_biblioteca, carrega_biblioteca
+#from text import a_text
+#from operacions import suma, resta, multiplica
+#from divisio import divideix
+#from ruffini import ruffini
+#from arrels import arrels_enteres, factoritza
+#from avaluacio import avalua, taula_valors, desa_taula_csv
+#from grafic import dibuixa
 
-noms, polinomis = carrega_biblioteca(BIBLIOTECA)
-print("Biblioteca carregada: " + str(len(noms)) + " polinomis.")
-opcio = ""
-while opcio != "0":
-    mostra_menu()
-    opcio = input("Tria una opció: ")
-    if opcio == "1":
-        opcio_introduir(noms, polinomis)
-    elif opcio == "2":
-        opcio_biblioteca(noms, polinomis)
-    elif opcio == "3":
-        opcio_desar(noms, polinomis)
-    elif opcio == "4":
-        opcio_operar(noms, polinomis)
-    elif opcio == "5":
-        opcio_dividir(noms, polinomis)
-    elif opcio == "6":
-        opcio_ruffini(noms, polinomis)
-    elif opcio == "7":
-        opcio_arrels(noms, polinomis)
-    elif opcio == "8":
-        opcio_valors(noms, polinomis)
-    elif opcio == "9":
-        opcio_grafic(noms, polinomis)
-    elif opcio != "0":
-        print("Opció no vàlida.")
-desa_biblioteca(BIBLIOTECA, noms, polinomis)
-print("Biblioteca desada. Fins aviat!")
+#BIBLIOTECA = "biblioteca.txt"
+#HISTORIAL = "historial.txt"
+# ============================== fi del bloc 1
+
+
+# ======================================================================
+# BLOC 2 · registra: l'historial
+# Comenteu-lo: TOTS ELS DEPARTAMENTS
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def registra(text):
+#    with open(HISTORIAL, "a", encoding="utf-8") as fitxer:
+#        fitxer.write(text + "\n")
+# ============================== fi del bloc 2
+
+
+# ======================================================================
+# BLOC 3 · com_a_text i demana_polinomi
+# Comenteu-lo: TOTS ELS DEPARTAMENTS
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def com_a_text(p):
+#    return a_text(p)
+
+
+#def demana_polinomi(noms, polinomis):
+#    nom = input("Nom del polinomi: ")
+#    p = cerca_polinomi(noms, polinomis, nom)
+#    if p == []:
+#        print("No hi ha cap polinomi amb aquest nom.")
+#    return nom, p
+# ============================== fi del bloc 3
+
+
+# ======================================================================
+# BLOC 4 · Opció 1 · introduir un polinomi
+# Comenteu-lo: Departament Interfície
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def opcio_introduir(noms, polinomis):
+#    nom = input("Nom del polinomi nou (per exemple, R): ")
+#    p = llegir_coeficients(input("Coeficients separats per espais: "))
+#    if nom in noms:
+#        polinomis[noms.index(nom)] = p
+#    else:
+#        noms.append(nom)
+#        polinomis.append(p)
+#    print(nom + " = " + com_a_text(p))
+#    registra("nou polinomi " + nom + " = " + com_a_text(p))
+# ============================== fi del bloc 4
+
+
+# ======================================================================
+# BLOC 5 · Opció 2 · veure la biblioteca
+# Comenteu-lo: Departament Interfície
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def opcio_biblioteca(noms, polinomis):
+#    if noms == []:
+#        print("La biblioteca és buida.")
+#    for i in range(len(noms)):
+#        print("  " + noms[i] + " = " + com_a_text(polinomis[i]))
+# ============================== fi del bloc 5
+
+
+# ======================================================================
+# BLOC 6 · Opció 3 · desar la biblioteca
+# Comenteu-lo: Departament Interfície
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def opcio_desar(noms, polinomis):
+#    desa_biblioteca(BIBLIOTECA, noms, polinomis)
+#    print("Biblioteca desada a " + BIBLIOTECA)
+#    registra("biblioteca desada")
+# ============================== fi del bloc 6
+
+
+# ======================================================================
+# BLOC 7 · Opció 4 · sumar, restar o multiplicar
+# Comenteu-lo: Departament Àlgebra
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def opcio_operar(noms, polinomis):
+#    nom_p, p = demana_polinomi(noms, polinomis)
+#    nom_q, q = demana_polinomi(noms, polinomis)
+#    if p == [] or q == []:
+#        return
+#    operacio = input("Operació (+, - o *): ")
+#    if operacio == "+":
+#        r = suma(p, q)
+#    elif operacio == "-":
+#        r = resta(p, q)
+#    elif operacio == "*":
+#        r = multiplica(p, q)
+#    else:
+#        print("Operació no vàlida.")
+#        return
+#    text = "(" + com_a_text(p) + ") " + operacio + " (" + com_a_text(q) + ") = " + com_a_text(r)
+#    print(text)
+#    registra(text)
+# ============================== fi del bloc 7
+
+
+# ======================================================================
+# BLOC 8 · Opció 5 · dividir
+# Comenteu-lo: Departament Àlgebra
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def opcio_dividir(noms, polinomis):
+#    nom_p, p = demana_polinomi(noms, polinomis)
+#    nom_d, d = demana_polinomi(noms, polinomis)
+#    if p == [] or d == []:
+#        return
+#    if d[0] != 1:
+#        print("El divisor ha de tenir coeficient principal 1.")
+#        return
+#    q, r = divideix(p, d)
+#    print("Quocient: " + com_a_text(q))
+#    print("Residu: " + com_a_text(r))
+#    registra(nom_p + " : " + nom_d + " -> quocient " + com_a_text(q) + ", residu " + com_a_text(r))
+# ============================== fi del bloc 8
+
+
+# ======================================================================
+# BLOC 9 · Opció 6 · Ruffini
+# Comenteu-lo: Departament Arrels
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def opcio_ruffini(noms, polinomis):
+#    nom, p = demana_polinomi(noms, polinomis)
+#    if p == []:
+#        return
+#    a = int(input("Valor de a: "))
+#    q, r = ruffini(p, a)
+#    print("Quocient: " + com_a_text(q))
+#    print("Residu: " + str(r))
+#    registra("Ruffini de " + nom + " per (x - " + str(a) + "): quocient " + com_a_text(q) + ", residu " + str(r))
+# ============================== fi del bloc 9
+
+
+# ======================================================================
+# BLOC 10 · Opció 7 · arrels i factorització
+# Comenteu-lo: Departament Arrels
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def opcio_arrels(noms, polinomis):
+#    nom, p = demana_polinomi(noms, polinomis)
+#    if p == []:
+#        return
+#    if p[-1] == 0:
+#        print("El terme independent és 0: aquesta opció no ho contempla.")
+#        return
+#    arrels = arrels_enteres(p)
+#    totes, queda = factoritza(p)
+#    print("Arrels enteres: " + str(arrels))
+#    print("Arrels amb multiplicitat: " + str(totes))
+#    print("Polinomi que queda: " + com_a_text(queda))
+#    registra("arrels de " + nom + ": " + str(totes))
+# ============================== fi del bloc 10
+
+
+# ======================================================================
+# BLOC 11 · Opció 8 · valor en un punt i taula de valors
+# Comenteu-lo: Departament Anàlisi
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def opcio_valors(noms, polinomis):
+#    nom, p = demana_polinomi(noms, polinomis)
+#    if p == []:
+#        return
+#    x = float(input("Valor de x: "))
+#    print(nom + "(" + str(x) + ") = " + str(avalua(p, x)))
+#    registra(nom + "(" + str(x) + ") = " + str(avalua(p, x)))
+#    if input("Vols la taula de valors? (s/n): ") == "s":
+#        inici = int(input("Des de: "))
+#        final = int(input("Fins a: "))
+#        xs, ys = taula_valors(p, inici, final, 1)
+#        for i in range(len(xs)):
+#            print("  x = " + str(xs[i]) + "   " + nom + "(x) = " + str(ys[i]))
+#        if input("Vols desar-la en un fitxer CSV? (s/n): ") == "s":
+#            desa_taula_csv(p, inici, final, 1, "taula.csv")
+#            print("Taula desada a taula.csv")
+#            registra("taula de " + nom + " desada a taula.csv")
+# ============================== fi del bloc 11
+
+
+# ======================================================================
+# BLOC 12 · Opció 9 · gràfic
+# Comenteu-lo: Departament Anàlisi
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def opcio_grafic(noms, polinomis):
+#    nom, p = demana_polinomi(noms, polinomis)
+#    if p == []:
+#        return
+#    inici = int(input("Des de: "))
+#    final = int(input("Fins a: "))
+#    dibuixa(p, inici, final, nom + " = " + com_a_text(p))
+#    registra("gràfic de " + nom)
+# ============================== fi del bloc 12
+
+
+# ======================================================================
+# BLOC 13 · El menú i el programa principal
+# Comenteu-lo: TOTS ELS DEPARTAMENTS
+# ----------------------------------------------------------------------
+# > 
+# > 
+# > 
+# > 
+# ----------------------------------------------------------------------
+#def mostra_menu():
+#    print()
+#    print("========= POLINOMIS =========")
+#    print("1. Introduir un polinomi")
+#    print("2. Veure la biblioteca")
+#    print("3. Desar la biblioteca")
+#    print("4. Sumar, restar o multiplicar")
+#    print("5. Dividir")
+#    print("6. Ruffini per (x - a)")
+#    print("7. Arrels i factorització")
+#    print("8. Valor en un punt i taula de valors")
+#    print("9. Gràfic")
+#    print("0. Sortir")
+
+
+#noms, polinomis = carrega_biblioteca(BIBLIOTECA)
+#print("Biblioteca carregada: " + str(len(noms)) + " polinomis.")
+#opcio = ""
+#while opcio != "0":
+#    mostra_menu()
+#    opcio = input("Tria una opció: ")
+#    if opcio == "1":
+#        opcio_introduir(noms, polinomis)
+#    elif opcio == "2":
+#        opcio_biblioteca(noms, polinomis)
+#    elif opcio == "3":
+#        opcio_desar(noms, polinomis)
+#    elif opcio == "4":
+#        opcio_operar(noms, polinomis)
+#    elif opcio == "5":
+#        opcio_dividir(noms, polinomis)
+#    elif opcio == "6":
+#        opcio_ruffini(noms, polinomis)
+#    elif opcio == "7":
+#        opcio_arrels(noms, polinomis)
+#    elif opcio == "8":
+#        opcio_valors(noms, polinomis)
+#    elif opcio == "9":
+#        opcio_grafic(noms, polinomis)
+#    elif opcio != "0":
+#        print("Opció no vàlida.")
+#desa_biblioteca(BIBLIOTECA, noms, polinomis)
+#print("Biblioteca desada. Fins aviat!")
+# ============================== fi del bloc 13
